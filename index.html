@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual-Perspective Journal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="Dual-Perspective Journal">Dual-Perspective Journal</h1>
+            <p class="subtitle">Secure channel for "me" and "him"</p>
+        </header>
+        
+        <div class="conversation-container" id="conversation">
+            <!-- Messages will be added here dynamically -->
+        </div>
+        
+        <div class="input-container">
+            <select id="perspective">
+                <option value="me">ME</option>
+                <option value="him">HIM</option>
+            </select>
+            <input type="text" id="newMessage" placeholder="Enter your message...">
+            <button id="addBtn"><i class="fas fa-paper-plane"></i> SEND</button>
+        </div>
+        
+        <footer>
+            <p id="footerText">SYSTEM STATUS: SECURE | ENTRY COUNT: 0 | LAST UPDATE: --:--:--</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
